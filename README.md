@@ -2,6 +2,12 @@
 
 A hands-on implementation of the core training loop behind neural networks, built with **NumPy only**: forward pass, MSE loss, hand-derived gradients and parameter updates, with no autograd or deep learning framework.
 
+## Architecture
+
+![Gradient Descent from Scratch architecture](docs/architecture.png)
+
+Linear and non-linear regression trained with a hand-written NumPy loop: no autograd, no deep learning framework.
+
 ## Skills practised
 
 - **Gradient descent by hand**: deriving and coding gradients of the MSE loss for each parameter
